@@ -1,0 +1,11 @@
+# Shielding Lives — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core cryptography (covers AES-GCM, HKDF, RSA, ChaCha20)
+cryptography>=41.0.0
+
+# Optional: True CRYSTALS-Kyber/Dilithium (requires liboqs system library)
+# To enable, install Open Quantum Safe: https://openquantumsafe.org/liboqs/
+# pip install pyoqs
+# Then replace KyberSimulator with: import oqs; kem = oqs.KEM("Kyber1024")
+# pyoqs>=0.7.2  # uncomment when liboqs is installed
